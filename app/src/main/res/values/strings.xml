@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartLearning</string>
+
+    <string name="welcome">Welcome</string>
+    <string name="login">Prijava</string>
+    <string name="register">Registracija</string>
+    <string name="subjects">Predmeti</string>
+
+    <string name="qa_title">Q&amp;A</string>
+    <string name="send">Pošalji</string>
+    <string name="history">Istorija</string>
+    <string name="save">Sačuvaj</string>
+
+    <string name="subject_label">Predmet: %1$s</string>
+    <string name="question_hint">Postavi pitanje…</string>
+    <string name="answer_placeholder">Odgovor će se pojaviti ovde…</string>
+</resources>

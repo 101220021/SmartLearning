@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.SmartLearning" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.Rounded</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Rounded</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.Rounded</item>
+    </style>
+</resources>

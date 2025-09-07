@@ -1,0 +1,21 @@
+<resources>
+    <style name="Theme.SmartLearning" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Edge-to-edge -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Tipografija: (opciono) kad dodaš font u res/font -->
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Shape (zaobljenja) -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.Rounded</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Rounded</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.Rounded</item>
+    </style>
+
+    <style name="Shape.Rounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

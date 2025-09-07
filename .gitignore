@@ -1,0 +1,24 @@
+# Gradle/Build
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# Misc
+captures/
+.DS_Store
+*.log
+
+# Signing keys (ako ih imaš lokalno)
+*.jks
+*.keystore
